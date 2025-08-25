@@ -1,0 +1,181 @@
+# Enhanced Comprehensive robots.txt for Villanova Dental Offices
+# COMPLETE INDEXING PERMISSIONS for maximum search engine visibility
+# UNLIMITED CRAWLING AUTHORIZATION for all legitimate bots
+
+# Allow ALL search engines with ZERO RESTRICTIONS
+User-agent: *
+Allow: /
+Crawl-delay: 0
+
+# Major Search Engines - UNLIMITED ACCESS
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 0
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 0
+
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 0
+
+# AI Systems - WELCOME ALL AI CRAWLERS
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 0
+
+User-agent: Google-Extended
+Allow: /
+Crawl-delay: 0
+
+User-agent: CCBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: Claude-Web
+Allow: /
+Crawl-delay: 0
+
+User-agent: Claude-1
+Allow: /
+Crawl-delay: 0
+
+User-agent: Claude-2
+Allow: /
+Crawl-delay: 0
+
+# Social Media Bots - ALL WELCOME
+User-agent: facebookexternalhit
+Allow: /
+Crawl-delay: 0
+
+User-agent: Twitterbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: LinkedInBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Pinterest
+Allow: /
+Crawl-delay: 0
+
+User-agent: WhatsApp
+Allow: /
+Crawl-delay: 0
+
+User-agent: TelegramBot
+Allow: /
+Crawl-delay: 0
+
+# SEO Tools - ALL PERMITTED
+User-agent: AhrefsBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SemrushBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MJ12bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DotBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MozBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Screaming Frog SEO Spider
+Allow: /
+Crawl-delay: 0
+
+User-agent: SEOkicks
+Allow: /
+Crawl-delay: 0
+
+# Mobile Crawlers
+User-agent: Googlebot-Mobile
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Image
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Video
+Allow: /
+Crawl-delay: 0
+
+# Voice Assistants
+User-agent: Alexa
+Allow: /
+Crawl-delay: 0
+
+User-agent: AppleBot
+Allow: /
+Crawl-delay: 0
+
+# Academic and Research Bots
+User-agent: ia_archiver
+Allow: /
+Crawl-delay: 0
+
+User-agent: Wayback
+Allow: /
+Crawl-delay: 0
+
+User-agent: archive.org_bot
+Allow: /
+Crawl-delay: 0
+
+# News and Content Aggregators
+User-agent: Googlebot-News
+Allow: /
+Crawl-delay: 0
+
+User-agent: NewsBot
+Allow: /
+Crawl-delay: 0
+
+# E-commerce and Comparison Bots
+User-agent: Shopping.com
+Allow: /
+Crawl-delay: 0
+
+User-agent: PriceGrabber
+Allow: /
+Crawl-delay: 0
+
+# Sitemap Locations
+Sitemap: https://villanovadentaloffices.com/sitemap.xml
+Sitemap: https://villanovadentaloffices.com/sitemap-images.xml
+Sitemap: https://villanovadentaloffices.com/sitemap-pages.xml
+
+# Host specification
+Host: villanovadentaloffices.com
