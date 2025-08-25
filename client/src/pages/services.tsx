@@ -4,7 +4,6 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Link } from "wouter";
 import { 
-  Stethoscope, 
   Award, 
   Users, 
   Parentheses, 
@@ -15,52 +14,55 @@ import {
   Clock,
   CheckCircle 
 } from "lucide-react";
+import { FaTooth } from "react-icons/fa";
+import { GiTooth } from "react-icons/gi";
+import { MdLocalHospital } from "react-icons/md";
 
 export default function Services() {
   const services = [
     {
-      name: "General Dentistry",
-      description: "Comprehensive oral health care for the entire family",
-      icon: Stethoscope,
+      name: "General Dentistry & Tooth Care",
+      description: "Comprehensive oral health and tooth care for the entire family",
+      icon: GiTooth,
       image: "https://images.unsplash.com/photo-1609840112855-9ab5ad8f66e4?w=400&h=250&fit=crop",
       procedures: ["Routine Cleanings", "Dental Examinations", "Fillings", "Crowns & Bridges", "Root Canal Therapy", "Extractions"],
       benefits: ["Preventive care to avoid major dental issues", "Early detection of oral health problems", "Personalized treatment plans"]
     },
     {
-      name: "Cosmetic Dentistry",
-      description: "Transform your smile with our aesthetic dental treatments",
+      name: "Cosmetic Dentistry & Teeth Enhancement",
+      description: "Transform your smile and teeth with our aesthetic dental treatments",
       icon: Award,
       image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=250&fit=crop",
       procedures: ["Teeth Whitening", "Porcelain Veneers", "Cosmetic Bonding", "Smile Makeovers", "Gum Contouring"],
       benefits: ["Boost confidence with a beautiful smile", "Natural-looking results", "Minimally invasive procedures"]
     },
     {
-      name: "Dental Implants",
-      description: "Permanent solutions for missing teeth",
+      name: "Dental Implants & Tooth Replacement",
+      description: "Permanent dental solutions for missing teeth and tooth replacement",
       icon: Users,
       image: "https://images.unsplash.com/photo-1605684954998-685c79d6a018?w=400&h=250&fit=crop",
       procedures: ["Single Tooth Implants", "Multiple Implants", "All-on-4 Treatment", "Implant-Supported Dentures"],
       benefits: ["Permanent tooth replacement", "Preserve jawbone structure", "Natural look and feel"]
     },
     {
-      name: "Orthodontics",
-      description: "Straighten teeth for optimal function and aesthetics",
+      name: "Orthodontics & Teeth Straightening",
+      description: "Straighten teeth for optimal dental function and beautiful teeth aesthetics",
       icon: Parentheses,
       image: null,
       procedures: ["Traditional Braces", "Invisalign Clear Aligners", "Retainers", "Orthodontic Consultations"],
       benefits: ["Improved bite function", "Enhanced facial aesthetics", "Easier cleaning and maintenance"]
     },
     {
-      name: "Oral Surgery",
-      description: "Surgical procedures for complex dental conditions",
+      name: "Oral Surgery & Tooth Extraction",
+      description: "Surgical dental procedures for complex dental and tooth conditions",
       icon: Heart,
       image: null,
       procedures: ["Wisdom Tooth Removal", "Tooth Extractions", "Oral Pathology", "Bone Grafting", "Sinus Lifts"],
       benefits: ["Relief from pain and discomfort", "Prevention of complications", "Improved oral health"]
     },
     {
-      name: "Pediatric Dentistry",
-      description: "Specialized care for children and adolescents",
+      name: "Pediatric Dentistry & Children's Teeth",
+      description: "Specialized dental and tooth care for children and adolescents",
       icon: Baby,
       image: null,
       procedures: ["Children's Cleanings", "Fluoride Treatments", "Sealants", "Space Maintainers", "Early Orthodontic Assessment"],
@@ -95,11 +97,11 @@ export default function Services() {
         <section className="py-20 bg-gradient-to-r from-dental-blue to-dental-dark text-white">
           <div className="container mx-auto px-4 text-center">
             <h1 className="text-4xl lg:text-6xl font-bold mb-6" data-testid="services-hero-title">
-              Comprehensive Dental Services
+              Comprehensive Dental & Tooth Care Services
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto mb-8" data-testid="services-hero-description">
-              From preventive care to complex treatments, we provide complete dental services 
-              using the latest technology and techniques for optimal patient outcomes.
+              From preventive tooth care to complex dental treatments, we provide complete dental and tooth care services 
+              using the latest dental technology and techniques for optimal dental health outcomes.
             </p>
             <Link href="/contact" data-testid="services-hero-cta">
               <Button className="bg-dental-green hover:bg-emerald-600 text-white px-8 py-4 text-lg font-semibold">

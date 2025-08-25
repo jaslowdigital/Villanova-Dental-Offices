@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Phone, Mail, MapPin, Menu, X, Stethoscope } from "lucide-react";
+import { Phone, Mail, MapPin, Menu, X } from "lucide-react";
+import { FaTooth } from "react-icons/fa";
 import { useIsMobile } from "@/hooks/use-mobile";
 
 export default function Header() {
@@ -46,7 +47,7 @@ export default function Header() {
         <div className="flex justify-between items-center">
           <Link href="/" className="flex items-center" data-testid="logo">
             <div className="text-2xl font-bold text-dental-dark">
-              <Stethoscope className="inline-block text-dental-green mr-2" />
+              <FaTooth className="inline-block text-dental-green mr-2" />
               Villanova Dental Offices
             </div>
           </Link>

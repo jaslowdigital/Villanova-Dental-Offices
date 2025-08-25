@@ -9,11 +9,11 @@ export default function Hero() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight" data-testid="hero-title">
-              Your Trusted <span className="text-dental-green">Dental Care</span> in Villanova
+              Your Trusted <span className="text-dental-green">Teeth & Dental</span> Care in Villanova
             </h1>
             <p className="text-xl mb-8 text-blue-100 leading-relaxed" data-testid="hero-description">
-              Experience exceptional dental care at our state-of-the-art practice located in the heart of Villanova, PA. 
-              Serving the Main Line community with comprehensive dental services for the whole family.
+              Experience exceptional tooth and dental care at our state-of-the-art dental office located in the heart of Villanova, PA. 
+              Serving the Main Line community with comprehensive dental and tooth care services for the whole family.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/contact" data-testid="button-schedule-consultation">

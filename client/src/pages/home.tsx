@@ -5,43 +5,46 @@ import Features from "@/components/features";
 import Testimonials from "@/components/testimonials";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
-import { ArrowRight, Award, Users, Parentheses, Stethoscope, Baby } from "lucide-react";
+import { ArrowRight, Award, Users, Parentheses, Baby } from "lucide-react";
+import { FaTooth } from "react-icons/fa";
+import { GiTooth } from "react-icons/gi";
+import { MdLocalHospital } from "react-icons/md";
 
 export default function Home() {
   const services = [
     {
-      name: "General Dentistry",
-      description: "Comprehensive oral health care including routine cleanings, fillings, and preventive treatments.",
+      name: "General Dentistry & Tooth Care",
+      description: "Comprehensive oral health and tooth care including routine teeth cleanings, dental fillings, and preventive dental treatments.",
       image: "https://images.unsplash.com/photo-1609840112855-9ab5ad8f66e4?w=400&h=250&fit=crop",
-      icon: Stethoscope
+      icon: GiTooth
     },
     {
-      name: "Cosmetic Dentistry", 
-      description: "Enhance your smile with veneers, teeth whitening, and other aesthetic treatments.",
+      name: "Cosmetic Dentistry & Teeth Whitening", 
+      description: "Enhance your smile and teeth with veneers, professional teeth whitening, and other aesthetic dental treatments.",
       image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=250&fit=crop",
       icon: Award
     },
     {
-      name: "Dental Implants",
-      description: "Permanent tooth replacement solutions using the latest implant technology.", 
+      name: "Dental Implants & Tooth Replacement",
+      description: "Permanent tooth replacement solutions using the latest dental implant technology for missing teeth.", 
       image: "https://images.unsplash.com/photo-1605684954998-685c79d6a018?w=400&h=250&fit=crop",
       icon: Users
     },
     {
-      name: "Orthodontics",
-      description: "Traditional braces and Invisalign clear aligners for perfect teeth alignment.",
+      name: "Orthodontics & Teeth Straightening",
+      description: "Traditional braces and Invisalign clear aligners for perfect teeth alignment and straight teeth.",
       image: null,
       icon: Parentheses
     },
     {
-      name: "Oral Surgery",
-      description: "Wisdom tooth extraction, root canal therapy, and other surgical procedures.",
+      name: "Oral Surgery & Tooth Extraction",
+      description: "Wisdom tooth extraction, tooth removal, root canal therapy, and other dental surgical procedures.",
       image: null,
-      icon: Stethoscope
+      icon: GiTooth
     },
     {
-      name: "Pediatric Dentistry",
-      description: "Specialized dental care for children in a comfortable, kid-friendly environment.",
+      name: "Pediatric Dentistry & Children's Teeth",
+      description: "Specialized dental and tooth care for children's teeth in a comfortable, kid-friendly dental environment.",
       image: null,
       icon: Baby
     },
@@ -60,10 +63,10 @@ export default function Home() {
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
               <h2 className="text-4xl font-bold text-dental-dark mb-4" data-testid="services-title">
-                Comprehensive Dental Services
+                Comprehensive Dental & Tooth Care Services
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto" data-testid="services-description">
-                From routine cleanings to complex procedures, we offer a full range of dental services to keep your smile healthy and beautiful.
+                From routine teeth cleanings to complex dental procedures, we offer a full range of dental and tooth care services to keep your teeth, smile, and oral health in perfect condition.
               </p>
             </div>
 

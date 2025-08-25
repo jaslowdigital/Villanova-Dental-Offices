@@ -54,10 +54,10 @@ export default function About() {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div>
                 <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight" data-testid="about-hero-title">
-                  Meet Our Expert <span className="text-dental-green">Dental Team</span>
+                  Meet Our Expert <span className="text-dental-green">Dental & Tooth Care Team</span>
                 </h1>
                 <p className="text-xl text-blue-100 leading-relaxed mb-8" data-testid="about-hero-description">
-                  At Villanova Dental Offices, our experienced team of dental professionals is committed to providing exceptional care to every patient. Located conveniently near Villanova University, we've been serving the Main Line community with compassionate, comprehensive dental care.
+                  At Villanova Dental Offices, our experienced team of dental professionals is committed to providing exceptional dental and tooth care to every patient. Located conveniently near Villanova University, we've been serving the Main Line community with compassionate, comprehensive dental and tooth care services.
                 </p>
                 <Link href="/contact" data-testid="about-hero-cta">
                   <Button className="bg-dental-green hover:bg-emerald-600 text-white px-8 py-4 text-lg font-semibold">

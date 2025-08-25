@@ -4,18 +4,18 @@ export default function Features() {
   const features = [
     {
       icon: UserCheck,
-      title: "Expert Dentists",
-      description: "Board-certified professionals with years of experience in comprehensive dental care.",
+      title: "Expert Dentists & Dental Team",
+      description: "Board-certified dental professionals with years of experience in comprehensive tooth and dental care.",
     },
     {
       icon: Settings,
-      title: "Modern Technology",
-      description: "State-of-the-art equipment and the latest dental technologies for precise treatment.",
+      title: "Modern Dental Technology",
+      description: "State-of-the-art dental equipment and the latest dental technologies for precise tooth treatments.",
     },
     {
       icon: Heart,
-      title: "Compassionate Care",
-      description: "Gentle, patient-centered approach ensuring comfort throughout your dental experience.",
+      title: "Compassionate Dental Care",
+      description: "Gentle, patient-centered dental approach ensuring comfort throughout your tooth and dental experience.",
     },
   ];
 

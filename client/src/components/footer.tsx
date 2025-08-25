@@ -1,5 +1,6 @@
 import { Link } from "wouter";
-import { Stethoscope, Facebook, Instagram, Star, Reply } from "lucide-react";
+import { Facebook, Instagram, Star, Reply } from "lucide-react";
+import { FaTooth } from "react-icons/fa";
 
 export default function Footer() {
   return (
@@ -8,7 +9,7 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-8">
           <div className="md:col-span-2">
             <div className="flex items-center mb-4" data-testid="footer-logo">
-              <Stethoscope className="text-dental-green mr-3 text-2xl" />
+              <FaTooth className="text-dental-green mr-3 text-2xl" />
               <span className="text-2xl font-bold">Villanova Dental Offices</span>
             </div>
             <p className="text-blue-100 mb-4 max-w-md" data-testid="footer-description">
