@@ -2,59 +2,59 @@
   "name": "Villanova Dental Offices",
   "short_name": "Villanova Dental",
   "description": "Premier dental care serving Villanova and the Main Line. Expert dentists, modern technology, comfortable experience. General dentistry, cosmetic procedures, implants, orthodontics, and emergency care.",
-  "start_url": "/",
+  "start_url": "https://villanovadentaloffices.com/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#0ea5e9",
   "orientation": "portrait-primary",
-  "scope": "/",
+  "scope": "https://villanovadentaloffices.com/",
   "lang": "en-US",
   "dir": "ltr",
   "icons": [
     {
-      "src": "/icons/icon-72x72.png",
+      "src": "https://villanovadentaloffices.com/icons/icon-72x72.png",
       "sizes": "72x72",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/icons/icon-96x96.png",
+      "src": "https://villanovadentaloffices.com/icons/icon-96x96.png",
       "sizes": "96x96",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/icons/icon-128x128.png",
+      "src": "https://villanovadentaloffices.com/icons/icon-128x128.png",
       "sizes": "128x128",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/icons/icon-144x144.png",
+      "src": "https://villanovadentaloffices.com/icons/icon-144x144.png",
       "sizes": "144x144",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/icons/icon-152x152.png",
+      "src": "https://villanovadentaloffices.com/icons/icon-152x152.png",
       "sizes": "152x152",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/icons/icon-192x192.png",
+      "src": "https://villanovadentaloffices.com/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/icons/icon-384x384.png",
+      "src": "https://villanovadentaloffices.com/icons/icon-384x384.png",
       "sizes": "384x384",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/icons/icon-512x512.png",
+      "src": "https://villanovadentaloffices.com/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
@@ -67,14 +67,14 @@
   ],
   "screenshots": [
     {
-      "src": "/screenshots/home-desktop.png",
+      "src": "https://villanovadentaloffices.com/screenshots/home-desktop.png",
       "sizes": "1280x720",
       "type": "image/png",
       "platform": "wide",
       "label": "Villanova Dental Offices Homepage"
     },
     {
-      "src": "/screenshots/services-mobile.png",
+      "src": "https://villanovadentaloffices.com/screenshots/services-mobile.png",
       "sizes": "750x1334",
       "type": "image/png",
       "platform": "narrow",
@@ -86,10 +86,10 @@
       "name": "Schedule Appointment",
       "short_name": "Appointment",
       "description": "Schedule a dental appointment",
-      "url": "/contact",
+      "url": "https://villanovadentaloffices.com/contact",
       "icons": [
         {
-          "src": "/icons/appointment-icon.png",
+          "src": "https://villanovadentaloffices.com/icons/appointment-icon.png",
           "sizes": "96x96",
           "type": "image/png"
         }
@@ -99,10 +99,10 @@
       "name": "Emergency Care",
       "short_name": "Emergency",
       "description": "Emergency dental care information",
-      "url": "/contact?emergency=true",
+      "url": "https://villanovadentaloffices.com/contact?emergency=true",
       "icons": [
         {
-          "src": "/icons/emergency-icon.png",
+          "src": "https://villanovadentaloffices.com/icons/emergency-icon.png",
           "sizes": "96x96",
           "type": "image/png"
         }
@@ -112,10 +112,10 @@
       "name": "Our Services",
       "short_name": "Services",
       "description": "View dental services",
-      "url": "/services",
+      "url": "https://villanovadentaloffices.com/services",
       "icons": [
         {
-          "src": "/icons/services-icon.png",
+          "src": "https://villanovadentaloffices.com/icons/services-icon.png",
           "sizes": "96x96",
           "type": "image/png"
         }
@@ -128,7 +128,7 @@
       "url": "tel:+16105550123",
       "icons": [
         {
-          "src": "/icons/phone-icon.png",
+          "src": "https://villanovadentaloffices.com/icons/phone-icon.png",
           "sizes": "96x96",
           "type": "image/png"
         }
@@ -138,7 +138,7 @@
   "related_applications": [],
   "prefer_related_applications": false,
   "share_target": {
-    "action": "/contact",
+    "action": "https://villanovadentaloffices.com/contact",
     "method": "GET",
     "enctype": "application/x-www-form-urlencoded",
     "params": {
@@ -150,11 +150,11 @@
   "protocol_handlers": [
     {
       "protocol": "tel",
-      "url": "/contact?phone=%s"
+      "url": "https://villanovadentaloffices.com/contact?phone=%s"
     },
     {
       "protocol": "mailto",
-      "url": "/contact?email=%s"
+      "url": "https://villanovadentaloffices.com/contact?email=%s"
     }
   ],
   "iarc_rating_id": "e84b072d-71b3-4d3e-86ae-31a8ce4e53b7",
