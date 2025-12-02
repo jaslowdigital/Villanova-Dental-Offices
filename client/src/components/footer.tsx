@@ -53,10 +53,10 @@ export default function Footer() {
             <ul className="space-y-2 text-blue-100">
               <li><Link href="/" className="hover:text-dental-green transition-colors" data-testid="footer-home">Home</Link></li>
               <li><Link href="/services" className="hover:text-dental-green transition-colors" data-testid="footer-services">Services</Link></li>
+              <li><Link href="/locations" className="hover:text-dental-green transition-colors" data-testid="footer-locations">Locations</Link></li>
               <li><Link href="/about" className="hover:text-dental-green transition-colors" data-testid="footer-about">About Us</Link></li>
               <li><Link href="/gallery" className="hover:text-dental-green transition-colors" data-testid="footer-gallery">Gallery</Link></li>
               <li><Link href="/contact" className="hover:text-dental-green transition-colors" data-testid="footer-contact">Contact</Link></li>
-              <li><a href="#" className="hover:text-dental-green transition-colors" data-testid="footer-forms">Patient Forms</a></li>
             </ul>
           </div>
 

@@ -8,6 +8,8 @@ import Services from "./pages/services";
 import About from "./pages/about";
 import Gallery from "./pages/gallery";
 import Contact from "./pages/contact";
+import Locations from "./pages/locations";
+import LocationDetail from "./pages/location-detail";
 import NotFound from "./pages/not-found";
 
 function Router() {
@@ -17,6 +19,8 @@ function Router() {
       <Route path="/services" component={Services} />
       <Route path="/about" component={About} />
       <Route path="/gallery" component={Gallery} />
+      <Route path="/locations" component={Locations} />
+      <Route path="/locations/:slug" component={LocationDetail} />
       <Route path="/contact" component={Contact} />
       <Route component={NotFound} />
     </Switch>
