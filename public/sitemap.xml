@@ -294,25 +294,151 @@
     <priority>0.6</priority>
   </url>
 
-  <!-- Blog/Educational Content -->
+  <!-- Blog/Educational Content - 20 SEO-Optimized Articles -->
   <url>
     <loc>https://villanovadentaloffices.com/blog</loc>
-    <lastmod>2024-08-25</lastmod>
+    <lastmod>2024-12-02</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://villanovadentaloffices.com/blog/dental-hygiene-tips</loc>
-    <lastmod>2024-08-25</lastmod>
+    <loc>https://villanovadentaloffices.com/blog/top-10-villanova-dental-offices-2025</loc>
+    <lastmod>2025-01-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://villanovadentaloffices.com/blog/teeth-whitening-guide</loc>
-    <lastmod>2024-08-25</lastmod>
+    <loc>https://villanovadentaloffices.com/blog/complete-guide-villanova-dental-offices-lancaster-ave-main-line</loc>
+    <lastmod>2025-01-12</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/how-to-choose-best-villanova-dental-office</loc>
+    <lastmod>2025-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/villanova-dental-offices-compared-services-pricing-reviews</loc>
+    <lastmod>2025-01-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/new-to-villanova-university-closest-best-dental-offices-students</loc>
+    <lastmod>2025-01-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/why-villanova-dental-offices-best-main-line</loc>
+    <lastmod>2025-01-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/emergency-dental-care-villanova-pa-best-offices-open-now</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/family-friendly-villanova-dental-offices-top-picks-parents</loc>
+    <lastmod>2024-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/cosmetic-dentistry-villanova-whitening-veneers-smile-makeovers</loc>
+    <lastmod>2024-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/villanova-dental-offices-same-day-appointments-lancaster-avenue</loc>
+    <lastmod>2024-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/affordable-villanova-dental-offices-insurance-payment-plans-student-discounts</loc>
+    <lastmod>2024-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/what-to-expect-first-visit-villanova-dental-office</loc>
+    <lastmod>2024-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/most-advanced-villanova-dental-offices-modern-technology-2025</loc>
+    <lastmod>2024-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/pediatric-dentists-villanova-best-childrens-dental-offices</loc>
+    <lastmod>2024-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/preventive-dental-care-villanova-pa-top-offices-long-term-health</loc>
+    <lastmod>2024-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/villanova-dental-offices-near-villanova-university-student-guide</loc>
+    <lastmod>2024-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/lancaster-ave-dental-offices-main-line-top-providers</loc>
+    <lastmod>2024-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/villanova-pa-dentist-map-nearest-dental-offices-home-campus</loc>
+    <lastmod>2024-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/why-residents-choose-villanova-dental-offices-cosmetic-family-dentistry</loc>
+    <lastmod>2024-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://villanovadentaloffices.com/blog/how-villanova-dental-offices-elevating-patient-care-main-line</loc>
+    <lastmod>2024-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

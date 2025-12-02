@@ -56,6 +56,7 @@ export default function Footer() {
               <li><Link href="/locations" className="hover:text-dental-green transition-colors" data-testid="footer-locations">Locations</Link></li>
               <li><Link href="/about" className="hover:text-dental-green transition-colors" data-testid="footer-about">About Us</Link></li>
               <li><Link href="/gallery" className="hover:text-dental-green transition-colors" data-testid="footer-gallery">Gallery</Link></li>
+              <li><Link href="/blog" className="hover:text-dental-green transition-colors" data-testid="footer-blog">Blog</Link></li>
               <li><Link href="/contact" className="hover:text-dental-green transition-colors" data-testid="footer-contact">Contact</Link></li>
             </ul>
           </div>
