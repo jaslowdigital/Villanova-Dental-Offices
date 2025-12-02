@@ -93,9 +93,32 @@ All URLs converted to absolute format:
 - Share target and protocol handlers: Absolute action URLs
 
 ### Sitemap (public/sitemap.xml)
-- 22+ URLs all using absolute format: `https://villanovadentaloffices.com/[path]`
+- 40+ URLs all using absolute format: `https://villanovadentaloffices.com/[path]`
+- Includes 19 location pages for Main Line communities
 - Image sitemaps with absolute image locations
 - Proper priority and changefreq values for SEO
+
+## Location Pages for Local SEO
+
+### Main Line Communities Served (18 towns)
+The website includes dedicated location pages for each Main Line Pennsylvania community:
+
+**File Structure:**
+- `client/src/data/locations.ts` - Location data with descriptions, distances, zip codes, highlights, and landmarks
+- `client/src/pages/locations.tsx` - Main locations listing page at `/locations`
+- `client/src/pages/location-detail.tsx` - Individual location pages at `/locations/:slug`
+
+**Towns Covered:**
+- Ardmore, Bryn Mawr, Wayne, Radnor, Haverford, Rosemont, St. Davids
+- Wynnewood, Narberth, Merion, Gladwyne, Devon, Berwyn, Paoli, Malvern
+- Bala Cynwyd, Overbrook, Strafford
+
+Each location page includes:
+- SEO-optimized content specific to that community
+- Distance from the Villanova office
+- Local landmarks and highlights
+- Served zip codes
+- Call-to-action for scheduling appointments
 
 ### React SPA Routing
 **Important**: React component routing remains relative (e.g., `href="/services"`) to preserve:
