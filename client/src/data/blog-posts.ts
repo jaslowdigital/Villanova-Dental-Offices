@@ -1,3 +1,24 @@
+import blogImage1 from "@assets/generated_images/modern_villanova_dental_reception.png";
+import blogImage2 from "@assets/generated_images/lancaster_avenue_villanova_aerial.png";
+import blogImage3 from "@assets/generated_images/patient_dentist_consultation_villanova.png";
+import blogImage4 from "@assets/generated_images/dental_office_comparison_infographic.png";
+import blogImage5 from "@assets/generated_images/villanova_university_campus_students.png";
+import blogImage6 from "@assets/generated_images/main_line_dental_office_exterior.png";
+import blogImage7 from "@assets/generated_images/emergency_dental_office_night.png";
+import blogImage8 from "@assets/generated_images/family-friendly_dental_waiting_room.png";
+import blogImage9 from "@assets/generated_images/cosmetic_dentistry_smile_transformation.png";
+import blogImage10 from "@assets/generated_images/dental_receptionist_scheduling_appointment.png";
+import blogImage11 from "@assets/generated_images/dental_billing_payment_options.png";
+import blogImage12 from "@assets/generated_images/new_patient_first_visit_forms.png";
+import blogImage13 from "@assets/generated_images/advanced_dental_technology_room.png";
+import blogImage14 from "@assets/generated_images/pediatric_dental_office_child.png";
+import blogImage15 from "@assets/generated_images/preventive_dental_cleaning_hygienist.png";
+import blogImage16 from "@assets/generated_images/college_student_near_dental_office.png";
+import blogImage17 from "@assets/generated_images/lancaster_avenue_panoramic_view.png";
+import blogImage18 from "@assets/generated_images/villanova_dental_office_map.png";
+import blogImage19 from "@assets/generated_images/healthy_family_main_line_smiles.png";
+import blogImage20 from "@assets/generated_images/dentist_patient_care_consultation.png";
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -6,6 +27,7 @@ export interface BlogPost {
   excerpt: string;
   publishDate: string;
   author: string;
+  heroImage: string;
   heroImagePrompt: string;
   heroImageAlt: string;
   content: BlogContent;
@@ -42,6 +64,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Looking for the best dental care near Villanova University? Our comprehensive guide ranks the top 10 dental offices in Villanova, PA for 2025, helping students and residents find quality care.",
     publishDate: "2025-01-15",
     author: "Dr. Sarah Mitchell",
+    heroImage: blogImage1,
     heroImagePrompt: "Modern dental office reception area in Villanova Pennsylvania with comfortable seating, natural lighting, dental awards on wall, professional and welcoming atmosphere, Main Line aesthetic, 2025 contemporary design",
     heroImageAlt: "Top-rated Villanova dental office reception area near Villanova University featuring modern design and welcoming atmosphere in Pennsylvania 2025",
     content: {
@@ -134,6 +157,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Navigate the dental care landscape of Lancaster Avenue and the Main Line with our comprehensive guide to Villanova dental offices, their services, and what makes each practice unique.",
     publishDate: "2025-01-12",
     author: "Dr. Michael Chen",
+    heroImage: blogImage2,
     heroImagePrompt: "Aerial view of Lancaster Avenue in Villanova Pennsylvania showing tree-lined street with professional buildings and dental office signs, Main Line suburban charm, autumn colors, prestigious neighborhood feel",
     heroImageAlt: "Lancaster Avenue in Villanova PA showing dental office locations along the Main Line's premier healthcare corridor in Pennsylvania",
     content: {
@@ -217,6 +241,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Selecting the right dental office is a crucial decision for your oral health. Our local guide helps Villanova, PA residents evaluate and choose the best dental practice for their needs.",
     publishDate: "2025-01-10",
     author: "Dr. Emily Rodriguez",
+    heroImage: blogImage3,
     heroImagePrompt: "Patient consulting with friendly dentist in modern Villanova Pennsylvania dental office, warm lighting, dental chair in background, professional healthcare environment, Main Line quality care",
     heroImageAlt: "Patient receiving personalized consultation at a Villanova PA dental office showcasing quality dental care on the Main Line",
     content: {
@@ -308,6 +333,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Make an informed decision with our detailed comparison of Villanova dental offices. We analyze services offered, pricing structures, and authentic patient reviews.",
     publishDate: "2025-01-08",
     author: "Dr. James Patterson",
+    heroImage: blogImage4,
     heroImagePrompt: "Split-screen comparison showing different dental office interiors in Villanova Pennsylvania, modern vs traditional, various treatment rooms, professional environments, comparison graphic style",
     heroImageAlt: "Comparison of Villanova PA dental offices showing diverse practice styles and treatment rooms for informed patient decision-making",
     content: {
@@ -393,6 +419,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Arriving at Villanova University and need a dentist? Our student-focused guide covers the best dental offices near campus, student discounts, and tips for navigating dental care away from home.",
     publishDate: "2025-01-05",
     author: "Dr. Lisa Thompson",
+    heroImage: blogImage5,
     heroImagePrompt: "Villanova University campus entrance with students walking, dental office sign visible nearby on Lancaster Avenue, sunny college atmosphere, Pennsylvania collegiate setting, young adults",
     heroImageAlt: "Villanova University campus near Lancaster Avenue dental offices providing convenient student dental care in Villanova Pennsylvania",
     content: {
@@ -476,6 +503,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "The Main Line is known for excellence, and Villanova dental offices exemplify this standard. Learn what sets Villanova dentists apart from other communities in the region.",
     publishDate: "2025-01-03",
     author: "Dr. Robert Williams",
+    heroImage: blogImage6,
     heroImagePrompt: "Prestigious Main Line Pennsylvania streetscape with Villanova dental office building, upscale suburban architecture, professional signage, manicured landscaping, autumn trees, affluent community aesthetic",
     heroImageAlt: "Premier Villanova dental office on Philadelphia's Main Line showcasing the exceptional quality of dental care in Pennsylvania",
     content: {
@@ -559,6 +587,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Dental emergencies require immediate attention. Find the best Villanova, PA dental offices offering emergency care, same-day appointments, and after-hours services when you need them most.",
     publishDate: "2025-01-01",
     author: "Dr. Amanda Foster",
+    heroImage: blogImage7,
     heroImagePrompt: "Dental office emergency entrance at night in Villanova Pennsylvania with lights on, open sign illuminated, urgent care dental setting, professional medical building, reassuring atmosphere",
     heroImageAlt: "Emergency dental care office open in Villanova PA providing urgent dental treatment for Main Line patients when they need it most",
     content: {
@@ -642,6 +671,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Parents in Villanova want the best dental care for their families. Discover the top family-friendly dental offices that welcome patients of all ages with care designed for kids and parents alike.",
     publishDate: "2024-12-28",
     author: "Dr. Jennifer Martinez",
+    heroImage: blogImage8,
     heroImagePrompt: "Happy family with children in welcoming Villanova Pennsylvania dental office waiting room, colorful kid-friendly decor, friendly staff, toys and books, warm family atmosphere, Main Line family practice",
     heroImageAlt: "Family-friendly dental office waiting room in Villanova PA designed for children and parents with welcoming atmosphere on the Main Line",
     content: {
@@ -726,6 +756,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Ready to transform your smile? Discover the top Villanova dental offices specializing in cosmetic dentistry, including professional whitening, porcelain veneers, and complete smile makeovers.",
     publishDate: "2024-12-25",
     author: "Dr. David Kim",
+    heroImage: blogImage9,
     heroImagePrompt: "Before and after smile transformation, cosmetic dentistry results, bright white teeth, porcelain veneers, professional dental photography, Villanova Pennsylvania Main Line quality, confident smile",
     heroImageAlt: "Stunning smile makeover results from cosmetic dentistry services at a Villanova PA dental office on the Main Line",
     content: {
@@ -809,6 +840,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "When you need dental care today, same-day appointments make all the difference. Discover which Villanova dental offices on Lancaster Avenue can see you without a long wait.",
     publishDate: "2024-12-22",
     author: "Dr. Michelle Brown",
+    heroImage: blogImage10,
     heroImagePrompt: "Modern dental office reception desk with friendly receptionist scheduling appointment in Villanova Pennsylvania, calendar showing today's date, welcoming environment, Lancaster Avenue location",
     heroImageAlt: "Dental office reception on Lancaster Avenue in Villanova PA scheduling same-day appointments for Main Line patients",
     content: {
@@ -892,6 +924,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Quality dental care shouldn't break the bank. Learn about affordable options at Villanova dental offices, including insurance acceptance, flexible payment plans, and special discounts for students.",
     publishDate: "2024-12-20",
     author: "Dr. Thomas Anderson",
+    heroImage: blogImage11,
     heroImagePrompt: "Friendly dental office billing coordinator helping patient with payment options in Villanova Pennsylvania, insurance forms visible, calculator, affordable healthcare concept, Main Line practice",
     heroImageAlt: "Affordable dental care payment consultation at Villanova PA dental office helping patients with insurance and payment plans on the Main Line",
     content: {
@@ -975,6 +1008,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "First dental visits can feel intimidating. We explain exactly what happens during your initial appointment at a Villanova dental office, so you can arrive relaxed and prepared.",
     publishDate: "2024-12-18",
     author: "Dr. Katherine Davis",
+    heroImage: blogImage12,
     heroImagePrompt: "New patient filling out forms in welcoming Villanova Pennsylvania dental office waiting room, clipboard, pen, comfortable seating, friendly receptionist in background, first visit atmosphere",
     heroImageAlt: "New patient checking in for first dental appointment at Villanova PA dental office on the Main Line",
     content: {
@@ -1058,6 +1092,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Technology transforms dental care. Learn which Villanova dental offices lead in adopting advanced technology like digital imaging, laser dentistry, and 3D treatment planning for better patient outcomes.",
     publishDate: "2024-12-15",
     author: "Dr. Steven Wright",
+    heroImage: blogImage13,
     heroImagePrompt: "High-tech dental treatment room in Villanova Pennsylvania with digital screens, laser equipment, 3D imaging machine, modern dental chair, futuristic medical technology, 2025 advanced dentistry",
     heroImageAlt: "State-of-the-art dental technology and equipment at advanced Villanova PA dental office featuring 2025's latest innovations on the Main Line",
     content: {
@@ -1141,6 +1176,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Your child deserves a dentist who specializes in making dental care comfortable and fun. Discover Villanova's top pediatric dental offices designed specifically for children's needs.",
     publishDate: "2024-12-12",
     author: "Dr. Sarah Johnson",
+    heroImage: blogImage14,
     heroImagePrompt: "Happy child in colorful pediatric dental office in Villanova Pennsylvania, toy-filled waiting room, friendly dentist, kid-friendly dental chair, bright cheerful decor, children's healthcare setting",
     heroImageAlt: "Child-friendly pediatric dental office in Villanova PA with colorful decor and welcoming atmosphere for young patients on the Main Line",
     content: {
@@ -1224,6 +1260,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Prevention is the foundation of excellent oral health. Learn about Villanova dental offices that prioritize preventive care to help you maintain a healthy smile for life.",
     publishDate: "2024-12-10",
     author: "Dr. Mark Sullivan",
+    heroImage: blogImage15,
     heroImagePrompt: "Dental hygienist performing professional cleaning on patient in modern Villanova Pennsylvania dental office, preventive care setting, gentle treatment, professional healthcare environment",
     heroImageAlt: "Professional preventive dental cleaning at Villanova PA dental office promoting long-term oral health on the Main Line",
     content: {
@@ -1307,6 +1344,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "As a Villanova University student, finding convenient dental care is essential. Our student-friendly guide highlights the best dental offices near campus that cater to student schedules and budgets.",
     publishDate: "2024-12-08",
     author: "Dr. Rachel Green",
+    heroImage: blogImage16,
     heroImagePrompt: "College student walking past dental office near Villanova University campus in Pennsylvania, backpack, autumn leaves, Lancaster Avenue signage, young adult healthcare accessibility",
     heroImageAlt: "Villanova University student accessing convenient dental care at nearby dental office on Lancaster Avenue in Pennsylvania",
     content: {
@@ -1390,6 +1428,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Lancaster Avenue is the Main Line's premier address for exceptional dental care. Learn why Villanova's Lancaster Ave dental offices are recognized as the region's top providers.",
     publishDate: "2024-12-05",
     author: "Dr. William Taylor",
+    heroImage: blogImage17,
     heroImagePrompt: "Panoramic view of Lancaster Avenue in Villanova Pennsylvania with professional buildings, dental office signage, tree-lined street, Main Line prestige, healthcare excellence, autumn setting",
     heroImageAlt: "Lancaster Avenue in Villanova PA home to the Main Line's premier dental offices and top dental care providers",
     content: {
@@ -1473,6 +1512,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Finding dental care close to you in Villanova, PA is easy with our location guide. Whether you're near Villanova University or in surrounding neighborhoods, discover the nearest dental offices.",
     publishDate: "2024-12-03",
     author: "Dr. Nancy Wilson",
+    heroImage: blogImage18,
     heroImagePrompt: "Map of Villanova Pennsylvania area with location pins marking dental offices, Main Line neighborhoods labeled, Lancaster Avenue highlighted, Villanova University campus visible, navigation concept",
     heroImageAlt: "Map showing dental office locations throughout Villanova PA and surrounding Main Line neighborhoods near Villanova University",
     content: {
@@ -1556,6 +1596,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Main Line residents have options for dental care—so why do so many choose Villanova? Learn what sets Villanova dental offices apart for cosmetic and family dentistry.",
     publishDate: "2024-12-01",
     author: "Dr. Christopher Lee",
+    heroImage: blogImage19,
     heroImagePrompt: "Happy Main Line family smiling together showing healthy teeth, Villanova Pennsylvania suburban background, multigenerational group, dental health success story, community pride",
     heroImageAlt: "Happy Main Line family with beautiful smiles from Villanova PA dental offices providing cosmetic and family dentistry services",
     content: {
@@ -1639,6 +1680,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Villanova dental offices are setting new standards for patient care on the Main Line. Discover how local practices are innovating to provide exceptional dental experiences.",
     publishDate: "2024-11-28",
     author: "Dr. Linda Harris",
+    heroImage: blogImage20,
     heroImagePrompt: "Caring dentist talking with patient in upscale Villanova Pennsylvania dental office, compassionate healthcare, modern treatment room, patient education, Main Line quality standard",
     heroImageAlt: "Villanova PA dentist providing elevated patient care with personalized attention and modern treatment approach on the Main Line",
     content: {

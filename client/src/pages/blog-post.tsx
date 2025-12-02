@@ -132,18 +132,14 @@ export default function BlogPost() {
           </div>
         </section>
 
-        <section className="relative h-64 md:h-80 bg-gradient-to-br from-dental-blue/10 to-dental-green/10">
-          <div className="absolute inset-0 flex items-center justify-center">
-            <div className="text-center p-6 max-w-2xl">
-              <BookOpen className="w-16 h-16 text-dental-blue/30 mx-auto mb-4" />
-              <p className="text-sm text-gray-500 italic">
-                <strong>Hero Image Prompt:</strong> {post.heroImagePrompt}
-              </p>
-              <p className="text-xs text-gray-400 mt-2">
-                <strong>Alt Text:</strong> {post.heroImageAlt}
-              </p>
-            </div>
-          </div>
+        <section className="relative h-64 md:h-96">
+          <img 
+            src={post.heroImage} 
+            alt={post.heroImageAlt}
+            className="w-full h-full object-cover"
+            data-testid="blog-post-hero-image"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
         </section>
 
         <section className="py-12">
@@ -226,8 +222,12 @@ export default function BlogPost() {
                             className="block group"
                           >
                             <div className="flex gap-3">
-                              <div className="w-16 h-16 bg-gradient-to-br from-dental-blue/20 to-dental-green/20 rounded-lg flex-shrink-0 flex items-center justify-center">
-                                <BookOpen className="w-6 h-6 text-dental-blue/40" />
+                              <div className="w-16 h-16 rounded-lg flex-shrink-0 overflow-hidden">
+                                <img 
+                                  src={recentPost.heroImage} 
+                                  alt={recentPost.heroImageAlt}
+                                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                                />
                               </div>
                               <div>
                                 <h4 className="text-sm font-medium text-gray-900 group-hover:text-dental-blue transition-colors line-clamp-2">

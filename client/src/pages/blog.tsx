@@ -47,15 +47,13 @@ export default function Blog() {
                 data-testid={`blog-card-${post.slug}`}
               >
                 <CardHeader className="p-0">
-                  <div className="relative h-48 bg-gradient-to-br from-dental-blue/20 to-dental-green/20 overflow-hidden">
-                    <div className="absolute inset-0 flex items-center justify-center">
-                      <div className="text-center p-4">
-                        <BookOpen className="w-12 h-12 text-dental-blue/40 mx-auto mb-2" />
-                        <span className="text-xs text-gray-500 italic">
-                          Hero Image: {post.heroImagePrompt.substring(0, 60)}...
-                        </span>
-                      </div>
-                    </div>
+                  <div className="relative h-48 overflow-hidden">
+                    <img 
+                      src={post.heroImage} 
+                      alt={post.heroImageAlt}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      data-testid={`blog-image-${post.slug}`}
+                    />
                     {index < 3 && (
                       <Badge className="absolute top-3 left-3 bg-dental-blue text-white">
                         Latest
